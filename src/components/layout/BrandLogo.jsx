@@ -1,10 +1,9 @@
-function BrandLogo() {
+import soniaFloresLogo from "../../assets/img/SoniaFloresLogo-transparent.png";
+
+function BrandLogo({ className = "" }) {
   return (
-    <div className="brand-logo">
-      <p className="brand-logo__word">
-        S<span className="accent">O</span>MA
-      </p>
-      <p className="brand-logo__sub">Starter Landing Kit</p>
+    <div className={`brand-logo ${className}`.trim()} aria-label="Glamour Hair Studio logo">
+      <img className="brand-logo__image" src={soniaFloresLogo} alt="Glamour Hair Studio" />
     </div>
   );
 }

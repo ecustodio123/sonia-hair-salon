@@ -1,25 +1,17 @@
 export const topNavLinks = [
   { label: "Home", to: "/" },
-  { label: "Components", to: "/components" },
-  { label: "About", to: "#" },
-  { label: "Contact", to: "#" },
+  { label: "Services", to: "/services" },
+  { label: "Women", to: "/women" },
+  { label: "Men", to: "/men" },
+  { label: "Gallery", to: "/gallery" },
+  { label: "Contact", to: "/contact" },
 ];
 
-export const mainNavDropdowns = [
-  {
-    label: "Skin Conditions",
-    options: ["Option 1", "Option 2", "Option 3", "Option 4"],
-  },
-  {
-    label: "Procedures",
-    options: ["Option 1", "Option 2", "Option 3", "Option 4"],
-  },
-  {
-    label: "Laser & Energy",
-    options: ["Option 1", "Option 2", "Option 3", "Option 4"],
-  },
-  {
-    label: "Esthetics",
-    options: ["Option 1", "Option 2", "Option 3", "Option 4"],
-  },
+export const footerNavLinks = [
+  { label: "Home", to: "/" },
+  { label: "Services", to: "/services" },
+  { label: "Women", to: "/women" },
+  { label: "Men", to: "/men" },
+  { label: "Gallery", to: "/gallery" },
+  { label: "Contact", to: "/contact" },
 ];

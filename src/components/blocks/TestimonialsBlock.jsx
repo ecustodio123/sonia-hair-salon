@@ -5,9 +5,12 @@ import SectionHeading from "../primitives/SectionHeading";
 
 function TestimonialsBlock() {
   return (
-    <section className="surface-section">
+    <section className="surface-section section-light">
       <Container>
-        <SectionHeading title="Testimonials Section" description="Simple reusable card grid for social proof." />
+        <SectionHeading
+          title="Trusted by Our Clients"
+          description="Local clients choose us for consistent results, personalized recommendations, and a welcoming salon experience."
+        />
         <div className="card-grid three">
           {testimonials.map((item) => (
             <TestimonialCard key={item.name} item={item} />

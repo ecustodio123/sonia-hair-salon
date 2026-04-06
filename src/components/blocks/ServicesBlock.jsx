@@ -1,23 +1,21 @@
 import { services } from "../../data/demoContent";
-import LoopCarousel from "../composites/LoopCarousel";
 import ServiceCard from "../composites/ServiceCard";
 import Container from "../primitives/Container";
 import SectionHeading from "../primitives/SectionHeading";
 
 function ServicesBlock() {
   return (
-    <section className="surface-section">
+    <section className="surface-section services-block">
       <Container>
         <SectionHeading
-          title="Reusable Service Cards Carousel"
-          description="Autoplay + drag loop carousel that you can reuse in landing pages."
+          title="Get Your Perfect Hairstyle"
+          description="Custom services for women and men, from everyday shape-ups to complete color transformations."
         />
-        <LoopCarousel
-          items={services}
-          renderItem={(item, key) => <ServiceCard key={key} item={item} />}
-          visibleItems={4}
-          autoplayMs={2600}
-        />
+        <div className="card-grid three">
+          {services.slice(0, 3).map((item) => (
+            <ServiceCard key={item.title} item={item} />
+          ))}
+        </div>
       </Container>
     </section>
   );

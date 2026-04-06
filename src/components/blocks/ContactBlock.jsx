@@ -2,11 +2,11 @@ import Button from "../primitives/Button";
 import Container from "../primitives/Container";
 import SectionHeading from "../primitives/SectionHeading";
 
-function ContactBlock() {
+function ContactBlock({ title = "Book Your Next Visit", description = "Tell us which service you need and your preferred date. We will confirm your appointment shortly." }) {
   return (
-    <section className="surface-section">
+    <section className="surface-section contact-section">
       <Container>
-        <SectionHeading title="Contact Block" description="Reusable contact section with form + map." />
+        <SectionHeading title={title} description={description} />
         <div className="contact-block">
           <article className="contact-panel">
             <div className="form-grid">
@@ -18,19 +18,21 @@ function ContactBlock() {
               <option value="" disabled>
                 Interested in
               </option>
-              <option>Option 1</option>
-              <option>Option 2</option>
+              <option>Haircut + Styling</option>
+              <option>Color Service</option>
+              <option>Women Services</option>
+              <option>Men Services</option>
             </select>
             <textarea className="textarea" rows="5" placeholder="Message" style={{ marginTop: "0.7rem" }} />
             <Button className="w-full" style={{ marginTop: "0.7rem" }}>
-              Submit
+              Send Request
             </Button>
           </article>
 
           <article className="contact-panel">
             <iframe
-              title="Demo map"
-              src="https://maps.google.com/maps?q=New%20Jersey&t=&z=11&ie=UTF8&iwloc=&output=embed"
+              title="Sonia Hair Salon map"
+              src="https://maps.google.com/maps?q=242%20Raritan%20Ave%20Highland%20Park%20NJ&t=&z=13&ie=UTF8&iwloc=&output=embed"
               loading="lazy"
             />
           </article>

@@ -1,22 +1,23 @@
 :root {
-  --color-primary: #153f6b;
-  --color-primary-700: #103760;
-  --color-primary-800: #0d3259;
-  --color-secondary: #2f8f8d;
-  --color-accent: #f28a1b;
+  --color-primary: #1f1b1c;
+  --color-primary-700: #151214;
+  --color-primary-800: #0f0d0e;
+  --color-secondary: #f3efe9;
+  --color-accent: #D4AF37;
+  /* --color-accent: #A67C00; */
 
-  --color-text-primary: #2f2f2f;
-  --color-text-muted: #33597d;
+  --color-text-primary: #302b2c;
+  --color-text-muted: #6f6668;
   --color-surface: #ffffff;
-  --color-bg-page: #fafafa;
-  --color-bg-soft: #f4f7fa;
-  --color-border: #d8dce0;
-  --color-border-soft: #ececec;
+  --color-bg-page: #f5f3f0;
+  --color-bg-soft: #efebe5;
+  --color-border: #d8cec1;
+  --color-border-soft: #e7dfd4;
 
-  --color-primary-rgb: 21, 63, 107;
-  --radius-sm: 0.6rem;
-  --radius-md: 1rem;
-  --radius-lg: 1.2rem;
+  --color-primary-rgb: 31, 27, 28;
+  --radius-sm: 0.4rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
 
   --space-1: 0.25rem;
   --space-2: 0.5rem;
@@ -24,5 +25,5 @@
   --space-4: 1rem;
   --space-5: 1.5rem;
   --space-6: 2rem;
-  --space-7: 3rem;
+  --space-7: 3.5rem;
 }
