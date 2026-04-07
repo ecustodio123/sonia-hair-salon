@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "Sonia Hair Salon"
+  },
+  "language": {
+    "switchLabel": "Idioma",
+    "es": "ES",
+    "en": "EN"
+  },
+  "navigation": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "women": "Mujer",
+    "men": "Hombre",
+    "gallery": "Galería",
+    "contact": "Contacto",
+    "components": "Componentes"
+  },
+  "header": {
+    "homeAria": "Ir al inicio",
+    "navAria": "Navegación principal"
+  },
+  "logo": {
+    "aria": "Logo de Glamour Hair Studio",
+    "alt": "Glamour Hair Studio"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Sonia Hair Salon",
+      "title": "Arte Capilar Moderno para Mujer y Hombre",
+      "description": "Cortes de precisión, color dimensional y peinados saludables en un ambiente cálido. Reserva tu próxima transformación con nuestros estilistas.",
+      "cta": "Reservar Cita"
+    },
+    "servicesBlock": {
+      "title": "Logra Tu Peinado Perfecto",
+      "description": "Servicios personalizados para mujer y hombre, desde mantenimiento diario hasta transformaciones de color completas."
+    },
+    "testimonialsBlock": {
+      "title": "Clientes que Confían en Nosotros",
+      "description": "Nuestros clientes locales nos eligen por resultados consistentes, recomendaciones personalizadas y una experiencia acogedora en el salón."
+    }
+  },
+  "contactBlock": {
+    "defaultTitle": "Reserva Tu Próxima Visita",
+    "defaultDescription": "Cuéntanos qué servicio necesitas y tu fecha preferida. Confirmaremos tu cita en breve.",
+    "fields": {
+      "fullName": "Nombre Completo*",
+      "phone": "Teléfono*",
+      "email": "Correo Electrónico*",
+      "interestedIn": "Interesado en",
+      "message": "Mensaje"
+    },
+    "options": {
+      "haircutStyling": "Corte + Peinado",
+      "colorService": "Servicio de Color",
+      "womenServices": "Servicios para Mujer",
+      "menServices": "Servicios para Hombre"
+    },
+    "submit": "Enviar Solicitud",
+    "mapTitle": "Mapa Sonia Hair Salon"
+  },
+  "pages": {
+    "services": {
+      "title": "Servicios del Salón",
+      "description": "Servicios capilares diseñados para estilo, mantenimiento y resultados saludables a largo plazo.",
+      "ctaQuestion": "¿Necesitas una recomendación personalizada de nuestros estilistas?",
+      "ctaButton": "Contáctanos"
+    },
+    "women": {
+      "title": "Mujer",
+      "description": "Cortes, peinados y color especializados según tu textura de cabello, estilo de vida y look deseado."
+    },
+    "men": {
+      "title": "Hombre",
+      "description": "Cortes limpios y grooming con acabados modernos o clásicos, adaptados a tu estilo personal."
+    },
+    "gallery": {
+      "title": "Galería",
+      "description": "Una muestra de nuestros cortes, coloraciones y acabados de peinado recientes."
+    },
+    "contact": {
+      "title": "Contacto",
+      "description": "Llámanos al 732-900-1583 o envía una solicitud abajo. Te ayudamos a elegir el servicio ideal."
+    },
+    "notFound": {
+      "title": "404 - Página No Encontrada",
+      "description": "La ruta que buscas no está disponible en este momento.",
+      "backHome": "Volver al Inicio"
+    },
+    "components": {
+      "title": "Vitrina de Componentes",
+      "description": "Primitivos y compuestos reutilizables.",
+      "buttonPrimary": "Botón Primario",
+      "buttonSecondary": "Botón Secundario",
+      "buttonOutline": "Botón Outline"
+    }
+  },
+  "footer": {
+    "description": "Salón de belleza y cabello para mujer y hombre en Highland Park, New Jersey. Cortes de precisión, color, peinado y cuidado capilar saludable.",
+    "addressTitle": "Dirección",
+    "openHoursTitle": "Horarios",
+    "hours": {
+      "monTue": "Lun - Mar: Cerrado",
+      "wedThu": "Mié - Jue: 11:00 am - 8:00 pm",
+      "friday": "Viernes: 11:00 am - 7:00 pm",
+      "saturday": "Sábado: 10:00 am - 5:00 pm",
+      "sunday": "Domingo: Cerrado"
+    },
+    "rights": "© 2026 Sonia Hair Salon. Todos los derechos reservados.",
+    "socialAria": "Redes sociales",
+    "socialInstagram": "Instagram",
+    "socialFacebook": "Facebook",
+    "socialTikTok": "TikTok"
+  },
+  "catalog": {
+    "services": {
+      "signatureHaircut": {
+        "title": "Corte Signature",
+        "description": "Asesoría según forma del rostro, ritual de lavado, corte de precisión y acabado pulido."
+      },
+      "blowoutStyling": {
+        "title": "Blowout y Peinado",
+        "description": "Volumen, movimiento y peinado para eventos con fijación duradera."
+      },
+      "customHairColor": {
+        "title": "Color Personalizado",
+        "description": "Gloss, balayage, highlights y corrección de color según tu tono."
+      },
+      "keratinSmoothing": {
+        "title": "Alisado con Keratina",
+        "description": "Tratamiento anti-frizz para textura sedosa y peinado diario más fácil."
+      },
+      "bridalEventHair": {
+        "title": "Novias y Eventos",
+        "description": "Recogidos elegantes y estilos glam para bodas y celebraciones especiales."
+      },
+      "scalpRepairCare": {
+        "title": "Cuidado de Cuero Cabelludo",
+        "description": "Mascarillas nutritivas y planes restaurativos para un cabello más sano."
+      }
+    },
+    "womenServices": {
+      "layeredPrecisionCut": {
+        "title": "Corte en Capas de Precisión",
+        "description": "Cortes con movimiento adaptados a tu rostro y rutina diaria."
+      },
+      "balayageHighlights": {
+        "title": "Balayage y Highlights",
+        "description": "Dimensión suave y luminosidad personalizada de bajo mantenimiento."
+      },
+      "formalStyling": {
+        "title": "Peinado Formal",
+        "description": "Ondas suaves, recogidos pulidos y acabados listos para cámara."
+      }
+    },
+    "menServices": {
+      "classicModernCuts": {
+        "title": "Cortes Clásicos y Modernos",
+        "description": "Trabajo limpio con tijera y máquina, desde estilos clásicos hasta texturizados."
+      },
+      "beardShaping": {
+        "title": "Perfilado de Barba",
+        "description": "Líneas detalladas, difuminado de contornos y acondicionamiento para un acabado preciso."
+      },
+      "grayBlending": {
+        "title": "Difuminado de Canas",
+        "description": "Balance de tono natural que mantiene profundidad y brillo saludable."
+      }
+    },
+    "galleryImages": {
+      "glossyBrunette": "Brunette Brillante",
+      "softBlondeBalayage": "Balayage Rubio Suave",
+      "elegantUpdo": "Recogido Elegante",
+      "texturedBob": "Bob Texturizado",
+      "copperColorMelt": "Copper Color Melt",
+      "mensFade": "Fade Masculino",
+      "highShineStyling": "Peinado de Alto Brillo",
+      "eventReadyWaves": "Ondas para Evento"
+    },
+    "testimonials": {
+      "daniela": {
+        "name": "Daniela M.",
+        "text": "El resultado del color fue exactamente lo que quería. El equipo escuchó y explicó cada paso."
+      },
+      "karen": {
+        "name": "Karen R.",
+        "text": "El mejor blowout de la zona. El peinado me duró todo el fin de semana sin perder volumen."
+      },
+      "michael": {
+        "name": "Michael S.",
+        "text": "Atención rápida, fade limpio y gran detalle en el servicio. Totalmente recomendado."
+      }
+    }
+  },
+  "business": {
+    "phoneHref": "7329001583",
+    "phoneDisplay": "732-900-1583",
+    "email": "soniahairsalon@email.com",
+    "addressLine1": "76 Livingston Ave.",
+    "addressLine2": "New Brunswick, NJ 08901"
+  }
+}

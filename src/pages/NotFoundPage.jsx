@@ -1,17 +1,18 @@
 import { NavLink } from "react-router-dom";
+import { useI18n } from "../lang/i18n";
 import Button from "../components/primitives/Button";
 import Container from "../components/primitives/Container";
 
 function NotFoundPage() {
+  const { t } = useI18n();
+
   return (
     <main className="surface-section">
       <Container>
-        <h1 style={{ color: "var(--color-primary)", marginTop: 0 }}>404 - Page Not Found</h1>
-        <p style={{ color: "var(--color-text-muted)" }}>
-          The page you are looking for is not available right now.
-        </p>
+        <h1 style={{ color: "var(--color-primary)", marginTop: 0 }}>{t("pages.notFound.title")}</h1>
+        <p style={{ color: "var(--color-text-muted)" }}>{t("pages.notFound.description")}</p>
         <NavLink to="/" style={{ display: "inline-block", marginTop: "1rem" }}>
-          <Button>Back Home</Button>
+          <Button>{t("pages.notFound.backHome")}</Button>
         </NavLink>
       </Container>
     </main>

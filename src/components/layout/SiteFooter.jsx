@@ -1,50 +1,68 @@
+import { useI18n } from "../../lang/i18n";
 import Container from "../primitives/Container";
 import BrandLogo from "./BrandLogo";
 
 function SiteFooter() {
+  const { t } = useI18n();
+
   return (
     <footer className="footer">
       <Container className="footer-grid">
         <div>
-          <h3 className="footer-brand">Sonia Hair Salon</h3>
-          <p>
-            Beauty and hair salon service for women and men in Highland Park, New Jersey. Precision cuts,
-            color, styling, and healthy hair care.
-          </p>
-          <p className="footer-highlight">732-900-1583</p>
-          <p>soniahairsalon@email.com</p>
-          <div className="footer-socials" aria-label="Social links">
-            <a className="social-pill" href="https://www.instagram.com/soniafloreshair/?hl=es" target="_blank" rel="noreferrer" aria-label="Instagram">
-              <img src="/instagram-icon.svg" alt="Instagram" />
+          <BrandLogo className="footer-logo" />
+          <p>{t("footer.description")}</p>
+          <p className="footer-highlight">{t("business.phoneDisplay")}</p>
+          <p>{t("business.email")}</p>
+          <div className="footer-socials" aria-label={t("footer.socialAria")}>
+            <a
+              className="social-pill"
+              href="https://www.instagram.com/soniafloreshair/?hl=es"
+              target="_blank"
+              rel="noreferrer"
+              aria-label={t("footer.socialInstagram")}
+            >
+              <img src="/instagram-icon.svg" alt={t("footer.socialInstagram")} />
             </a>
-            <a className="social-pill" href="https://www.facebook.com/profile.php?id=100063058268349" target="_blank" rel="noreferrer" aria-label="Facebook">
-              <img src="/facebook-icon.svg" alt="Facebook" />
+            <a
+              className="social-pill"
+              href="https://www.facebook.com/profile.php?id=100063058268349"
+              target="_blank"
+              rel="noreferrer"
+              aria-label={t("footer.socialFacebook")}
+            >
+              <img src="/facebook-icon.svg" alt={t("footer.socialFacebook")} />
             </a>
-            <a className="social-pill" href="https://www.instagram.com/soniafloreshair/?hl=es" target="_blank" rel="noreferrer" aria-label="TikTok">
-              <img src="/tiktok-icon.svg" alt="TikTok" />
+            <a
+              className="social-pill"
+              href="https://www.instagram.com/soniafloreshair/?hl=es"
+              target="_blank"
+              rel="noreferrer"
+              aria-label={t("footer.socialTikTok")}
+            >
+              <img src="/tiktok-icon.svg" alt={t("footer.socialTikTok")} />
             </a>
           </div>
         </div>
 
         <div>
-          <h4>Address</h4>
+          <h4>{t("footer.addressTitle")}</h4>
           <p>
-            242 Raritan Ave.
+            {t("business.addressLine1")}
             <br />
-            Highland Park, NJ 08904
+            {t("business.addressLine2")}
           </p>
         </div>
 
         <div>
-          <h4>Open Hours</h4>
-          <p>Mon - Tue: Closed</p>
-          <p>Wed - Thu: 11:00 am - 8:00 pm</p>
-          <p>Friday: 11:00 am - 7:00 pm</p>
-          <p>Saturday: 10:00 am - 5:00 pm</p>
-          <p>Sunday: Closed</p>
+          <h4>{t("footer.openHoursTitle")}</h4>
+          <p>{t("footer.hours.monTue")}</p>
+          <p>{t("footer.hours.wedThu")}</p>
+          <p>{t("footer.hours.friday")}</p>
+          <p>{t("footer.hours.saturday")}</p>
+          <p>{t("footer.hours.sunday")}</p>
         </div>
       </Container>
-      <div className="footer-bottom">© 2026 Sonia Hair Salon. All rights reserved.</div>
+      <div className="footer-bottom">{t("footer.rights")}</div>
     </footer>
   );
 }

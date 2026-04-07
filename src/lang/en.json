@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "Sonia Hair Salon"
+  },
+  "language": {
+    "switchLabel": "Language",
+    "es": "ES",
+    "en": "EN"
+  },
+  "navigation": {
+    "home": "Home",
+    "services": "Services",
+    "women": "Women",
+    "men": "Men",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "components": "Components"
+  },
+  "header": {
+    "homeAria": "Go to homepage",
+    "navAria": "Primary navigation"
+  },
+  "logo": {
+    "aria": "Glamour Hair Studio logo",
+    "alt": "Glamour Hair Studio"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Sonia Hair Salon",
+      "title": "Modern Hair Art for Women and Men",
+      "description": "Precision cuts, dimensional color, and healthy styling in a warm studio atmosphere. Book your next transformation with our stylists.",
+      "cta": "Book Appointment"
+    },
+    "servicesBlock": {
+      "title": "Get Your Perfect Hairstyle",
+      "description": "Custom services for women and men, from everyday shape-ups to complete color transformations."
+    },
+    "testimonialsBlock": {
+      "title": "Trusted by Our Clients",
+      "description": "Local clients choose us for consistent results, personalized recommendations, and a welcoming salon experience."
+    }
+  },
+  "contactBlock": {
+    "defaultTitle": "Book Your Next Visit",
+    "defaultDescription": "Tell us which service you need and your preferred date. We will confirm your appointment shortly.",
+    "fields": {
+      "fullName": "Full Name*",
+      "phone": "Phone*",
+      "email": "Email*",
+      "interestedIn": "Interested in",
+      "message": "Message"
+    },
+    "options": {
+      "haircutStyling": "Haircut + Styling",
+      "colorService": "Color Service",
+      "womenServices": "Women Services",
+      "menServices": "Men Services"
+    },
+    "submit": "Send Request",
+    "mapTitle": "Sonia Hair Salon map"
+  },
+  "pages": {
+    "services": {
+      "title": "Salon Services",
+      "description": "Haircare services designed for style, maintenance, and healthy long-term results.",
+      "ctaQuestion": "Need a custom recommendation from our stylists?",
+      "ctaButton": "Contact Us"
+    },
+    "women": {
+      "title": "Women",
+      "description": "Specialized cuts, styling, and color services tailored to your hair texture, lifestyle, and desired look."
+    },
+    "men": {
+      "title": "Men",
+      "description": "Clean cuts and grooming services with modern or classic finishes, built around your personal style."
+    },
+    "gallery": {
+      "title": "Gallery",
+      "description": "A quick look at our recent cuts, color work, and styling finishes."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Call us at 732-900-1583 or send a request below. We are happy to help you pick the right service."
+    },
+    "notFound": {
+      "title": "404 - Page Not Found",
+      "description": "The page you are looking for is not available right now.",
+      "backHome": "Back Home"
+    },
+    "components": {
+      "title": "Components Showcase",
+      "description": "Reusable primitives and composites.",
+      "buttonPrimary": "Primary Button",
+      "buttonSecondary": "Secondary Button",
+      "buttonOutline": "Outline Button"
+    }
+  },
+  "footer": {
+    "description": "Beauty and hair salon service for women and men in Highland Park, New Jersey. Precision cuts, color, styling, and healthy hair care.",
+    "addressTitle": "Address",
+    "openHoursTitle": "Open Hours",
+    "hours": {
+      "monTue": "Mon - Tue: Closed",
+      "wedThu": "Wed - Thu: 11:00 am - 8:00 pm",
+      "friday": "Friday: 11:00 am - 7:00 pm",
+      "saturday": "Saturday: 10:00 am - 5:00 pm",
+      "sunday": "Sunday: Closed"
+    },
+    "rights": "© 2026 Sonia Hair Salon. All rights reserved.",
+    "socialAria": "Social links",
+    "socialInstagram": "Instagram",
+    "socialFacebook": "Facebook",
+    "socialTikTok": "TikTok"
+  },
+  "catalog": {
+    "services": {
+      "signatureHaircut": {
+        "title": "Signature Haircut",
+        "description": "Face-shape consultation, shampoo ritual, precision cut, and polished finish."
+      },
+      "blowoutStyling": {
+        "title": "Blowout & Styling",
+        "description": "Volume, movement, and event-ready styling with long-lasting hold."
+      },
+      "customHairColor": {
+        "title": "Custom Hair Color",
+        "description": "Gloss, balayage, highlights, and color correction personalized to your tone."
+      },
+      "keratinSmoothing": {
+        "title": "Keratin Smoothing",
+        "description": "Frizz-control treatment for silky texture and easier day-to-day styling."
+      },
+      "bridalEventHair": {
+        "title": "Bridal & Event Hair",
+        "description": "Elegant updos and soft glam styles for weddings and special celebrations."
+      },
+      "scalpRepairCare": {
+        "title": "Scalp & Repair Care",
+        "description": "Nourishing masks and restorative care plans for healthier strands."
+      }
+    },
+    "womenServices": {
+      "layeredPrecisionCut": {
+        "title": "Layered Precision Cut",
+        "description": "Movement-focused cuts tailored to your face shape and daily routine."
+      },
+      "balayageHighlights": {
+        "title": "Balayage & Highlights",
+        "description": "Soft dimension and custom brightness with low-maintenance grow-out."
+      },
+      "formalStyling": {
+        "title": "Formal Styling",
+        "description": "Soft waves, polished updos, and camera-ready finishes for events."
+      }
+    },
+    "menServices": {
+      "classicModernCuts": {
+        "title": "Classic & Modern Cuts",
+        "description": "Clean scissor and clipper work from timeless looks to textured styles."
+      },
+      "beardShaping": {
+        "title": "Beard Shaping",
+        "description": "Detailed line-up, contour blending, and conditioning for a sharp finish."
+      },
+      "grayBlending": {
+        "title": "Gray Blending",
+        "description": "Natural-looking tone balancing that keeps depth and healthy shine."
+      }
+    },
+    "galleryImages": {
+      "glossyBrunette": "Glossy Brunette",
+      "softBlondeBalayage": "Soft Blonde Balayage",
+      "elegantUpdo": "Elegant Updo",
+      "texturedBob": "Textured Bob",
+      "copperColorMelt": "Copper Color Melt",
+      "mensFade": "Men's Fade",
+      "highShineStyling": "High Shine Styling",
+      "eventReadyWaves": "Event Ready Waves"
+    },
+    "testimonials": {
+      "daniela": {
+        "name": "Daniela M.",
+        "text": "The color result was exactly what I wanted. The team listened and explained every step."
+      },
+      "karen": {
+        "name": "Karen R.",
+        "text": "Best blowout in town. The style lasted the whole weekend without losing volume."
+      },
+      "michael": {
+        "name": "Michael S.",
+        "text": "Fast service, clean fade, and great attention to detail. Highly recommended."
+      }
+    }
+  },
+  "business": {
+    "phoneHref": "7329001583",
+    "phoneDisplay": "732-900-1583",
+    "email": "soniahairsalon@email.com",
+    "addressLine1": "76 Livingston Ave.",
+    "addressLine2": "New Brunswick, NJ 08901"
+  }
+}

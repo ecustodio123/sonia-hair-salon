@@ -1,17 +1,8 @@
 export const topNavLinks = [
-  { label: "Home", to: "/" },
-  { label: "Services", to: "/services" },
-  { label: "Women", to: "/women" },
-  { label: "Men", to: "/men" },
-  { label: "Gallery", to: "/gallery" },
-  { label: "Contact", to: "/contact" },
-];
-
-export const footerNavLinks = [
-  { label: "Home", to: "/" },
-  { label: "Services", to: "/services" },
-  { label: "Women", to: "/women" },
-  { label: "Men", to: "/men" },
-  { label: "Gallery", to: "/gallery" },
-  { label: "Contact", to: "/contact" },
+  { key: "home", to: "/" },
+  { key: "services", to: "/services" },
+  { key: "women", to: "/women" },
+  { key: "men", to: "/men" },
+  { key: "gallery", to: "/gallery" },
+  { key: "contact", to: "/contact" },
 ];

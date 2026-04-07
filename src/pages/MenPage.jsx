@@ -1,19 +1,26 @@
 import { menServices } from "../data/demoContent";
+import { useI18n } from "../lang/i18n";
 import Container from "../components/primitives/Container";
 import SectionHeading from "../components/primitives/SectionHeading";
 import ServiceCard from "../components/composites/ServiceCard";
 
 function MenPage() {
+  const { t } = useI18n();
+
   return (
     <main className="surface-section">
       <Container>
-        <SectionHeading
-          title="Men"
-          description="Clean cuts and grooming services with modern or classic finishes, built around your personal style."
-        />
+        <SectionHeading title={t("pages.men.title")} description={t("pages.men.description")} />
         <div className="card-grid three">
           {menServices.map((item) => (
-            <ServiceCard key={item.title} item={item} />
+            <ServiceCard
+              key={item.id}
+              item={{
+                image: item.image,
+                title: t(`catalog.menServices.${item.id}.title`),
+                description: t(`catalog.menServices.${item.id}.description`),
+              }}
+            />
           ))}
         </div>
       </Container>

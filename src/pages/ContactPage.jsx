@@ -1,12 +1,12 @@
 import ContactBlock from "../components/blocks/ContactBlock";
+import { useI18n } from "../lang/i18n";
 
 function ContactPage() {
+  const { t } = useI18n();
+
   return (
     <main>
-      <ContactBlock
-        title="Contact"
-        description="Call us at 732-900-1583 or send a request below. We are happy to help you pick the right service."
-      />
+      <ContactBlock title={t("pages.contact.title")} description={t("pages.contact.description")} />
     </main>
   );
 }
