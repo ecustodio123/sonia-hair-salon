@@ -19,6 +19,12 @@
   transform: translateY(-1px);
 }
 
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.72;
+  transform: none;
+}
+
 .btn-primary {
   color: #ffffff;
   background: var(--color-accent);
@@ -364,11 +370,52 @@
   padding: 1rem;
 }
 
+.contact-booking {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-border-soft);
+}
+
+.contact-booking h3 {
+  margin: 0 0 0.35rem;
+  color: var(--color-primary);
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.contact-booking p {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.contact-booking__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.calendly-panel {
+  grid-column: 1 / -1;
+}
+
 .contact-panel iframe {
   width: 100%;
   height: 320px;
   border: 0;
   border-radius: 0.8rem;
+}
+
+.calendly-panel iframe {
+  height: min(760px, 82vh);
 }
 
 .form-grid {
@@ -390,6 +437,27 @@
 
 .textarea {
   resize: vertical;
+}
+
+.contact-status {
+  margin: 0.75rem 0 0;
+  padding: 0.65rem 0.7rem;
+  border-radius: 0.6rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.contact-status.is-success {
+  background: rgba(34, 122, 64, 0.12);
+  color: #1f6f3c;
+  border: 1px solid rgba(34, 122, 64, 0.28);
+}
+
+.contact-status.is-error {
+  background: rgba(165, 33, 49, 0.1);
+  color: #842434;
+  border: 1px solid rgba(165, 33, 49, 0.25);
 }
 
 .page-cta {
@@ -585,6 +653,14 @@
     grid-template-columns: 1fr;
   }
 
+  .contact-booking {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-booking__button {
+    width: 100%;
+  }
+
   .footer {
     margin-top: 2.4rem;
   }
@@ -608,5 +684,9 @@
 
   .page-hero h1 {
     line-height: 1.03;
+  }
+
+  .calendly-panel iframe {
+    height: 680px;
   }
 }

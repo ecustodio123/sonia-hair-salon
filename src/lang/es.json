@@ -56,8 +56,20 @@
       "womenServices": "Servicios para Mujer",
       "menServices": "Servicios para Hombre"
     },
+    "calendly": {
+      "title": "Reserva en línea",
+      "description": "Elige el horario que prefieras directamente en Calendly. También puedes enviarnos el formulario si necesitas ayuda para elegir un servicio.",
+      "cta": "Abrir Calendly",
+      "widgetTitle": "Calendario de reservas de Sonia Hair Salon"
+    },
     "submit": "Enviar Solicitud",
-    "mapTitle": "Mapa Sonia Hair Salon"
+    "mapTitle": "Mapa Sonia Hair Salon",
+    "submitLoading": "Enviando...",
+    "messages": {
+      "success": "¡Gracias! Tu solicitud fue enviada correctamente.",
+      "error": "No se pudo enviar tu solicitud. Inténtalo nuevamente en unos minutos.",
+      "configError": "El servicio de correo aún no está configurado. Por ahora contáctanos por teléfono."
+    }
   },
   "pages": {
     "services": {
@@ -196,6 +208,7 @@
     "phoneHref": "7329001583",
     "phoneDisplay": "732-900-1583",
     "email": "soniahairsalon@email.com",
+    "calendlyUrl": "https://calendly.com/ecustodioflores/30min",
     "addressLine1": "76 Livingston Ave.",
     "addressLine2": "New Brunswick, NJ 08901"
   }
